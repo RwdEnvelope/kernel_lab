@@ -1,0 +1,1 @@
+savedcmd_file_copy.ko := ld -r -m elf_x86_64 -z noexecstack --no-warn-rwx-segments --build-id=sha1  -T /usr/src/linux-headers-6.17.0-14-generic/scripts/module.lds -o file_copy.ko file_copy.o file_copy.mod.o .module-common.o
